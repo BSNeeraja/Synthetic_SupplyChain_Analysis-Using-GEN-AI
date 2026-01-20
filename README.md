@@ -1,4 +1,5 @@
 Synthetic Supply Chain Data Generation Using Generative AI
+
 Project Overview
 
 This project demonstrates the generation and augmentation of synthetic shipment data for an e-commerce supply chain scenario using Generative AI. All steps are implemented in Python, including data creation and realistic pattern simulation.
